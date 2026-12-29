@@ -1,5 +1,5 @@
-TAX_PERCENT = 10  # tax rate in percent (a made-up number)
-WIDTH = 40        # width of the printed lines
+TAX_PERCENT = 10 
+WIDTH = 40      
 
 
 def read_name(prompt):
@@ -62,10 +62,10 @@ def print_invoice(receipt, item_count, subtotal):
 
 
 def main():
-    subtotal = 0      # total of all lines, before discount
-    item_count = 0    # total quantity of items
-    item_number = 0   # counts the lines we have added
-    receipt = ""      # one text line per item
+    subtotal = 0     
+    item_count = 0  
+    item_number = 0  
+    receipt = ""  
 
     print(" Small Shop Cash Register - v2 ".center(WIDTH, "="))
 
